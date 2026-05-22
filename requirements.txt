@@ -1,0 +1,42 @@
+# Core
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+streamlit==1.35.0
+pydantic==2.7.0
+pydantic-settings==2.2.0
+python-dotenv==1.0.0
+
+# Database
+sqlalchemy==2.0.30
+aiosqlite==0.20.0
+
+# Telegram
+telethon==1.36.0
+
+# Web parsing
+beautifulsoup4==4.12.3
+httpx==0.27.0
+lxml==5.2.0
+
+# NLP Russian
+natasha==1.6.0
+pymorphy2==0.9.1
+pymorphy2-dicts-ru==2.4.417127.4579844
+
+# Graph
+networkx==3.3
+
+# ML / Metrics
+scikit-learn==1.5.0
+numpy==1.26.4
+scipy==1.13.0
+
+# Visualization
+pyvis==0.3.2
+plotly==5.22.0
+
+# Utils
+loguru==0.7.2
+pyyaml==6.0.1
+tqdm==4.66.0
+pandas==2.2.0

@@ -1,0 +1,41 @@
+telegram:
+  channels:
+    - name: "РБК"
+      channel: "@rbc_news"
+      type: "media"
+      credibility: 0.85
+
+    - name: "Интерфакс"
+      channel: "@interfaxonline"
+      type: "media"
+      credibility: 0.90
+
+    - name: "Московская биржа"
+      channel: "@moex_news"
+      type: "exchange"
+      credibility: 0.95
+
+    - name: "Ведомости"
+      channel: "@vedomosti"
+      type: "media"
+      credibility: 0.85
+
+    - name: "ЦБ РФ"
+      channel: "@cbr_official"
+      type: "regulator"
+      credibility: 1.00
+
+    - name: "Forbes Russia"
+      channel: "@forbesrussia"
+      type: "media"
+      credibility: 0.80
+
+    - name: "ТАСС"
+      channel: "@tass_agency"
+      type: "media"
+      credibility: 0.88
+
+    - name: "Коммерсантъ"
+      channel: "@kommersant"
+      type: "media"
+      credibility: 0.87

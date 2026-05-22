@@ -1,0 +1,12 @@
+.env
+*.session
+news.db
+data/raw/
+data/processed/*.gpickle
+__pycache__/
+.venv/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.streamlit
